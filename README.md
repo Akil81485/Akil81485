@@ -1,108 +1,198 @@
-<div align="center">
+```{=html}
+<h1 align="center">
+```
+Hey
+`<img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30" width="30" alt="waving developer">`{=html}
+I'm Akilan K
+```{=html}
+</h1>
+```
+```{=html}
+<p align="center">
+```
+`<img width="100%" alt="Akilan K animated Aurora profile banner" src="./assets/akilan-hero.svg">`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<strong>`{=html}Full-Stack Developer · AI/ML Enthusiast · Cybersecurity
+Researcher`</strong>`{=html}`<br>`{=html} Building scalable
+applications, exploring intelligent systems, and turning ideas into
+useful products.
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<a href="https://github.com/Akil81485">`{=html}GitHub`</a>`{=html} ·
+`<a href="https://akil81485.github.io/Akilan/">`{=html}Portfolio`</a>`{=html}
+```{=html}
+</p>
+```
 
-<p><sub>WOW PROFILE · AKIL81485 · LIVE</sub></p>
+------------------------------------------------------------------------
 
-<picture>
-  <img width="100%" alt="Akilan K animated Aurora profile banner" src="./assets/akilan-hero.svg">
-</picture>
+## About Me
 
-<p><strong>Frontend or full-stack engineer</strong> · the public internet</p>
-<p>B.E. Computer Science &amp; Engineering | Passionate Full-Stack Developer, AI/ML Enthusiast, and Cybersecurity Researcher | Building scalable applications, smart ML</p>
-<p><a href="https://github.com/Akil81485">GitHub</a> &nbsp;·&nbsp; <a href="https://akil81485.github.io/Akilan/">Website</a></p>
+-   Interested in full-stack development, artificial intelligence,
+    machine learning, and cybersecurity.
+-   Enjoy building practical applications and exploring new
+    technologies.
+-   Focused on learning, building, and continuously improving.
 
-</div>
+## GitHub Overview
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+```{=html}
+<p align="center">
+```
+`<img src="https://www.gitskins.com/api/section/stats?username=akil81485&amp;theme=aurora&amp;variant=wow&amp;mode=dark" alt="Akilan's GitHub statistics" width="100%">`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="https://streak-stats.demolab.com/?user=akil81485&amp;theme=nightowl&amp;hide_border=true&amp;cache_seconds=86400" alt="Akilan's GitHub contribution streak">`{=html}
+```{=html}
+</p>
+```
 
-## Identity, with signal
+------------------------------------------------------------------------
 
-<table width="100%">
-<tr>
-<td width="62%">
-<p>B.E. Computer Science &amp; Engineering | Passionate Full-Stack Developer, AI/ML Enthusiast, and Cybersecurity Researcher | Building scalable applications, smart ML</p>
-<p><strong>Focus:</strong> <code>Jupyter Notebook</code> · <code>Python</code> · <code>JavaScript</code></p>
-<p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p>
-</td>
-<td width="38%">
-<p><code>LIVE SIGNAL</code></p>
-<p><strong>27</strong> repos<br><strong>4</strong> stars<br><strong>102</strong> contributions<br><strong>6</strong> followers</p>
-</td>
-</tr>
-</table>
+## Languages & Tools
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+### Programming Languages
 
-## What moves the work
+```{=html}
+<p align="center">
+```
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48">`{=html}
+```{=html}
+</p>
+```
+### Frontend
 
-<img width="100%" alt="Akilan profile highlights" src="https://www.gitskins.com/api/section/highlights?username=akil81485&amp;theme=aurora&amp;items=Jupyter%20Notebook%3A%3ACurrent%20focus%7CPython%3A%3AIn%20the%20build%20queue%7CJavaScript%3A%3AIn%20the%20build%20queue&amp;variant=wow&amp;v=wow-highlights-1&amp;mode=dark">
+```{=html}
+<p align="center">
+```
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48">`{=html}
+`<img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48">`{=html}
+```{=html}
+</p>
+```
+### Backend
 
-<p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+```{=html}
+<p align="center">
+```
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48">`{=html}
+```{=html}
+</p>
+```
+### Databases
 
-## The tools behind the signal
+```{=html}
+<p align="center">
+```
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48">`{=html}
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48">`{=html}
+```{=html}
+</p>
+```
+### DevOps & Cloud
 
-<img width="100%" alt="Akilan technology stack" src="https://www.gitskins.com/api/section/stack?username=akil81485&amp;theme=aurora&amp;variant=wow&amp;v=wow-stack-1&amp;mode=dark">
+```{=html}
+<p align="center">
+```
+`<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48">`{=html}
+```{=html}
+</p>
+```
+### Tools
 
-<p align="center"><sub>Jupyter Notebook · Python · JavaScript · SCSS · TypeScript · C · CSS · HTML · chosen for the work, not the trend</sub></p>
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+```{=html}
+<p align="center">
+```
+`<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48">`{=html}
+`<img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="Visual Studio Code" width="48" height="48">`{=html}
+```{=html}
+</p>
+```
 
-## Built, shipped, shared
+------------------------------------------------------------------------
 
-<img width="100%" alt="Akilan project constellation" src="https://www.gitskins.com/api/section/projects?username=akil81485&amp;theme=aurora&amp;repos=akil8145%2FYouTube-Audio-Master-High-Quality-YouTube-to-AAC-and-ALAC-Converter%2Cakil81485%2FHRK%2Cakil81485%2FATS%2Cakil81485%2FAI-Clinical-Experience-Transfer-Agent&amp;variant=wow&amp;v=wow-projects-1&amp;mode=dark">
+## Featured Projects
 
-<img width="100%" alt="Akilan project timeline" src="https://www.gitskins.com/api/section/projects?username=akil81485&amp;theme=aurora&amp;repos=akil81485%2FYouTube-Audio-Master-High-Quality-YouTube-to-AAC-and-ALAC-Converter%2Cakil81485%2FHRK%2Cakil81485%2FATS%2Cakil81485%2FAI-Clinical-Experience-Transfer-Agent&amp;variant=wow-timeline&amp;v=wow-timeline-1&amp;mode=dark">
+```{=html}
+<p align="center">
+```
+`<img width="100%" alt="Akilan's featured projects" src="https://www.gitskins.com/api/section/projects?username=akil81485&amp;theme=aurora&amp;repos=akil81485%2FYouTube-Audio-Master-High-Quality-YouTube-to-AAC-and-ALAC-Converter%2Cakil81485%2FHRK%2Cakil81485%2FATS%2Cakil81485%2FAI-Clinical-Experience-Transfer-Agent&amp;variant=wow&amp;mode=dark">`{=html}
+```{=html}
+</p>
+```
+  -----------------------------------------------------------------------------------------------------------------------------------------------
+  Project                                                                                                     Description
+  ----------------------------------------------------------------------------------------------------------- -----------------------------------
+  [YouTube Audio                                                                                              Web app for converting YouTube
+  Master](https://github.com/Akil81485/YouTube-Audio-Master-High-Quality-YouTube-to-AAC-and-ALAC-Converter)   videos and playlists into AAC and
+                                                                                                              ALAC audio files. Built with Flask.
 
-<table width="100%">
-<tr>
-<td width="25%">
-<p><strong><a href="https://github.com/Akil81485/YouTube-Audio-Master-High-Quality-YouTube-to-AAC-and-ALAC-Converter">YouTube Audio Master</a></strong></p>
-<p>Web app for converting YouTube videos and playlists into AAC and ALAC audio files. Built with Flask.</p>
-<p><sub>HTML · ⭐ 4</sub></p>
-</td>
-<td width="25%">
-<p><strong><a href="https://github.com/Akil81485/HRK">HRK</a></strong></p>
-<p>A selected project from this public body of work.</p>
-<p><sub>Python</sub></p>
-</td>
-<td width="25%">
-<p><strong><a href="https://github.com/Akil81485/ATS">ATS</a></strong></p>
-<p>Interactive Job Skill Gap Analyzer built with Python and Streamlit.</p>
-<p><sub>Python</sub></p>
-</td>
-<td width="25%">
-<p><strong><a href="https://github.com/Akil81485/AI-Clinical-Experience-Transfer-Agent">AI Clinical Experience Transfer Agent</a></strong></p>
-<p>Exploring ways to preserve and transfer human clinical expertise.</p>
-<p><sub>Python</sub></p>
-</td>
-</tr>
-</table>
+  [HRK](https://github.com/Akil81485/HRK)                                                                     A selected project from my public
+                                                                                                              GitHub work.
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+  [ATS](https://github.com/Akil81485/ATS)                                                                     Interactive Job Skill Gap Analyzer
+                                                                                                              built with Python and Streamlit.
 
-## Momentum, made visible
+  [AI Clinical Experience Transfer Agent](https://github.com/Akil81485/AI-Clinical-Experience-Transfer-Agent) Exploring ways to preserve and
+                                                                                                              transfer human clinical expertise.
+  -----------------------------------------------------------------------------------------------------------------------------------------------
 
-<img width="100%" alt="Akilan GitHub stats" src="https://www.gitskins.com/api/section/stats?username=akil81485&amp;theme=aurora&amp;variant=wow&amp;v=wow-stats-1&amp;mode=dark">
+------------------------------------------------------------------------
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+## Activity
 
-## The trail behind the work
+```{=html}
+<p align="center">
+```
+`<img width="100%" alt="Akilan's GitHub contribution activity" src="https://www.gitskins.com/api/section/heatmap?username=akil81485&amp;theme=aurora&amp;variant=wow&amp;mode=dark">`{=html}
+```{=html}
+</p>
+```
 
-<img width="100%" alt="Akilan contribution heatmap" src="https://www.gitskins.com/api/section/heatmap?username=akil81485&amp;theme=aurora&amp;variant=wow&amp;v=wow-heatmap-1&amp;mode=dark">
+------------------------------------------------------------------------
 
-<p align="center"><sub>1 day current streak · 24 active days</sub></p>
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+## Connect with Me
 
-<div align="center">
-
-<p><sub>KEEP THE SIGNAL MOVING</sub></p>
-
-## Make something worth noticing
-
-<p>I like working with people who care about craft, context, and shipping the useful version.</p>
-
-<img width="100%" alt="Akilan contact links" src="https://www.gitskins.com/api/section/social?username=akil81485&amp;theme=aurora&amp;website=https%3A%2F%2Fakil81485.github.io%2FAkilan%2F&amp;variant=wow&amp;v=wow-social-1&amp;mode=dark">
-
-<p><a href="https://github.com/Akil81485">GitHub</a> &nbsp;·&nbsp; <a href="https://akil81485.github.io/Akilan/">Website</a></p>
-<p><sub>Akilan K · Custom Aurora banner with GitSkins sections</sub></p>
-
-</div>
+```{=html}
+<p align="center">
+```
+`<a href="https://github.com/Akil81485">`{=html}GitHub`</a>`{=html} ·
+`<a href="https://akil81485.github.io/Akilan/">`{=html}Portfolio`</a>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<sub>`{=html}KEEP THE SIGNAL MOVING · LEARN / BUILD / SHIP /
+REPEAT`</sub>`{=html}
+```{=html}
+</p>
+```
