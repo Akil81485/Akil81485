@@ -1,53 +1,126 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Akilan k</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=akil81485"><img src="https://www.gitskins.com/api/section/stats?username=akil81485&theme=github-dark&mode=dark" alt="akil81485's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=akil81485&theme=nightowl&hide_border=true&cache_seconds=86400" alt="akil81485's GitHub Streak"  />
-</p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=akil81485&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=akil81485&theme=github-dark&mode=dark" alt="Akilan k's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=akil81485&theme=github-dark&mode=dark" alt="akil81485's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Akilan%20k" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
 <div align="center">
-  <!---->
+
+<img src="./pixel-workspace.png" width="100%" alt="Akilan's pixel-art developer workspace">
+
+*The monitor scrolls my latest commits; the shelf holds a book for each technology I explore.*
+
 </div>
 
-<p align="center"><sub>Akilan k</sub></p>
+<table>
+<tr>
+<td width="58%" valign="middle">
 
-<p align="center"><sub>Akilan k · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=akil81485">GitSkins</a></sub></p>
+## <span style="color:#63e85c">› ABOUT ME</span>
+
+# Akilan K
+
+B.E. Computer Science & Engineering | Full-Stack Developer, AI/ML Enthusiast, and Cybersecurity Researcher building scalable applications, smart ML solutions, and reliable systems.
+
+</td>
+<td width="42%" valign="middle">
+
+**💼 Currently Working:** Smrikaam Technologies
+
+**🎯 Focus:** AI/ML, MLOps, Cloud & DevOps
+
+**📍 Location:** Coimbatore, Tamil Nadu, India
+
+**🎓 Education:** B.E. CSE
+
+**🚀 Motto:** Build | Deploy | Scale | Secure
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/⌘-COMMITS-172033?style=for-the-badge&labelColor=172033" alt="Commits">
+  <img src="https://img.shields.io/badge/⑂-REPOSITORIES-172033?style=for-the-badge&labelColor=172033" alt="Repositories">
+  <img src="https://img.shields.io/badge/★-STARS-172033?style=for-the-badge&labelColor=172033" alt="Stars">
+  <img src="https://img.shields.io/badge/🔥-STREAK-172033?style=for-the-badge&labelColor=172033" alt="Streak">
+</p>
+
+## <span style="color:#63e85c">› PROJECTS</span>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🧱 RAG Chatbot
+
+Document Q&A system using LangChain, ChromaDB and Sentence Transformers.
+
+`Python` `LangChain` `RAG`
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 Resume Analyzer
+
+AI-based resume parsing and job-matching system.
+
+`Python` `NLP` `Streamlit`
+
+</td>
+<td width="33%" valign="top">
+
+### 🏭 IIoT Safety System
+
+Intelligent AI + IoT safety system concept for worker protection in factories.
+
+`IoT` `AI` `ESP32`
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🎧 YouTube Audio Master
+
+Converts YouTube videos and playlists into audio formats.
+
+`Python` `Flask` `JavaScript`
+
+</td>
+<td width="33%" valign="top">
+
+### 🩺 Edge AI Healthcare
+
+Real-time healthcare monitoring and edge-AI inference project.
+
+`Python` `TensorFlow` `PyTorch`
+
+</td>
+<td width="33%" valign="top">
+
+### 🔐 FORTICRYPT
+
+Five-layer hybrid security system.
+
+`HTML` `JavaScript` `Cybersecurity`
+
+</td>
+</tr>
+</table>
+
+## <span style="color:#63e85c">› TECH STACK</span>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,tensorflow,huggingface,docker,kubernetes,aws,linux,vscode,github&theme=dark" alt="Python, databases, AI, Docker, Kubernetes, AWS, Linux, VS Code and GitHub">
+</p>
+
+## <span style="color:#63e85c">› CONNECT</span>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akilanofficial/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Akil81485"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://leetcode.com/u/8i9ywAKU5Y/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://hackerone.com/akilan_cx"><img src="https://img.shields.io/badge/HackerOne-Profile-494649?style=for-the-badge&logo=hackerone&logoColor=white" alt="HackerOne"></a>
+  <a href="mailto:akilan.3.official@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<div align="center">
+
+**BUILD · DEPLOY · SCALE · SECURE**
+
+</div>
