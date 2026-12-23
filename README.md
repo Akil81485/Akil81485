@@ -1,8 +1,10 @@
-# Akilan K. | Cloud & DevOps Engineer · AI/ML Enthusiast
+# Akilan K. | Cloud Data & AI Security Architect
 
 ![Akilan's Developer Workspace](./assets/akilan-workspace-banner.png)
 
-**BUILDING SYSTEMS · EXPLORING INTELLIGENCE · ENGINEERING THE FUTURE**
+**DESIGNING SECURE SYSTEMS · ENGINEERING INTELLIGENCE · BUILDING FOR SCALE**
+
+Cloud, data, AI/ML, software engineering and security — bringing these disciplines together to build practical digital solutions.
 
 [GitHub](https://github.com/Akil81485) · [LinkedIn](https://www.linkedin.com/in/akilanofficial) · [Portfolio](https://akil81485.github.io/Akilan/)
 
@@ -10,56 +12,76 @@
 
 ## 👨‍💻 About Me
 
-Computer Science graduate interested in building scalable software systems, intelligent applications, and secure digital solutions.
+I’m a Computer Science and Engineering graduate focused on the intersection of **cloud infrastructure, data, artificial intelligence and cybersecurity**. I work across software development and automation, exploring how secure architecture and intelligent systems can solve practical engineering problems.
 
-My interests span Cloud & DevOps, Artificial Intelligence, Machine Learning, Full-Stack Development, and Cybersecurity.
+My work and technical interests include:
 
-- ☁️ Exploring cloud infrastructure, system architecture, and deployment.
-- 🤖 Building and experimenting with AI/ML applications.
-- 💻 Developing practical full-stack solutions.
-- 🔐 Interested in cybersecurity and secure system design.
-- 🚀 Focused on continuous learning and real-world engineering challenges.
+- ☁️ **Cloud & Infrastructure:** Cloud services, deployment, containerization and infrastructure fundamentals.
+- 🛡️ **Security Engineering:** Secure application design, security-focused system thinking and DevSecOps practices.
+- 📊 **Data & AI:** Data workflows and AI/ML applications, from experimentation to implementation.
+- 💻 **Software Engineering:** Python, backend development, APIs and full-stack application development.
+- ⚙️ **Automation & Delivery:** Engineering workflows, integration, testing and deployment.
 
-**Education:** B.E. Computer Science & Engineering — Madras Institute of Technology
+I value clear architecture, practical implementation, maintainability and evidence-backed engineering decisions.
 
----
+## 💼 Professional Focus
 
-## ⚙️ Technical Stack
+**Cloud Data & AI Security Architect**
 
-### Programming Languages
+Smrikaam Technologies
 
-![Python and Java](https://skillicons.dev/icons?i=python,java)
-
-### Cloud & DevOps
-
-![Cloud and DevOps technologies](https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins,git)
-
-### AI, Development & Frameworks
-
-![Development technologies](https://skillicons.dev/icons?i=python,react,nextjs,nodejs,express,html,css,tailwind,bootstrap)
-
-### Databases
-
-![Database technologies](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite)
-
-### Development Tools
-
-![Development tools](https://skillicons.dev/icons?i=vscode,git,github)
+Working at the intersection of cloud, data, AI and security. This profile presents my professional focus and technical work; individual project and implementation details are documented in their respective repositories.
 
 ---
 
-## 🚀 Featured Projects
+## 🎓 Education
 
-| Project | Description | Link |
+- **B.E. – Computer Science and Engineering**  
+  Madras Institute of Technology, Anna University · 2022–2025
+- **Diploma – Petrochemical Engineering**  
+  Nandha Polytechnic · 2020–2022
+
+---
+
+## ⚙️ Technical Skills
+
+### Programming & Software Development
+
+![Programming and development](https://skillicons.dev/icons?i=python,cpp,js,ts,html,css,react,nextjs,nodejs)
+
+### Cloud, DevOps & Infrastructure
+
+![Cloud and DevOps](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux,git,github,githubactions)
+
+### AI, Machine Learning & Data
+
+![AI and data tools](https://skillicons.dev/icons?i=python,tensorflow,pytorch,postgres,mysql,mongodb)
+
+### Tools & Practices
+
+- APIs and backend integration
+- SQL and relational databases
+- CI/CD and version control
+- Containerization and deployment
+- Machine learning experimentation
+- Application security fundamentals
+
+---
+
+## 🚀 Selected Projects
+
+| Project | What it demonstrates | Repository |
 |---|---|---|
-| **YouTube Audio Master** | Flask-based web application for converting YouTube videos and playlists into high-quality AAC and ALAC audio formats. | [View Project →](https://github.com/Akil81485/YouTube-Audio-Master-High-Quality-YouTube-to-AAC-and-ALAC-Converter) |
-| **ATS – Job Skill Gap Analyzer** | Interactive Python and Streamlit application designed to analyze job skills and identify skill gaps. | [View Project →](https://github.com/Akil81485/ATS) |
-| **AI Clinical Experience Transfer Agent** | Exploring AI-driven approaches to preserve and transfer human clinical expertise. | [View Project →](https://github.com/Akil81485/AI-Clinical-Experience-Transfer-Agent) |
-| **HRK** | A selected software project from my GitHub portfolio. | [View Project →](https://github.com/Akil81485/HRK) |
+| **YouTube Audio Master** | Flask-based web application for converting YouTube videos and playlists into AAC and ALAC audio formats. | [View project](https://github.com/Akil81485/YouTube-Audio-Master-High-Quality-YouTube-to-AAC-and-ALAC-Converter) |
+| **ATS – Job Skill Gap Analyzer** | Python and Streamlit application for analyzing job-related skills and identifying skill gaps. | [View project](https://github.com/Akil81485/ATS) |
+| **AI Clinical Experience Transfer Agent** | An AI-focused project exploring approaches to capturing and transferring clinical expertise. | [View project](https://github.com/Akil81485/AI-Clinical-Experience-Transfer-Agent) |
+| **HRK** | Web platform project demonstrating application development and delivery. | [View project](https://github.com/Akil81485/HRK) |
+
+Explore my [repositories](https://github.com/Akil81485?tab=repositories) for more experiments, implementations and ongoing work.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity
 
 ![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=Akil81485&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB)
 
@@ -69,12 +91,14 @@ My interests span Cloud & DevOps, Artificial Intelligence, Machine Learning, Ful
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Connect
+
+I’m interested in engineering conversations and opportunities involving cloud platforms, data, AI/ML, software development and security.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/akilanofficial)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Akil81485)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akil81485.github.io/Akilan/)
 
-**LEARN · BUILD · DEPLOY · INNOVATE**
+**LEARN · BUILD · SECURE · INNOVATE**
 
-*Turning curiosity into code and ideas into solutions.*
+*Turning engineering ideas into practical digital solutions.*
